@@ -25,7 +25,7 @@ pi install npm:@damngamerz/pi-otel
 
 <!-- dl:@damngamerz/pi-otel starts -->
 
-~390 downloads in the last 30 days.
+~410 downloads in the last 30 days.
 
 <!-- dl:@damngamerz/pi-otel ends -->
 
@@ -40,7 +40,7 @@ pi install npm:pi-agentarium
 
 <!-- dl:pi-agentarium starts -->
 
-~120 downloads in the last 30 days.
+~130 downloads in the last 30 days.
 
 <!-- dl:pi-agentarium ends -->
 
