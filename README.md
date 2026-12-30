@@ -40,7 +40,7 @@ pi install npm:pi-agentarium
 
 <!-- dl:pi-agentarium starts -->
 
-~130 downloads in the last 30 days.
+~140 downloads in the last 30 days.
 
 <!-- dl:pi-agentarium ends -->
 
